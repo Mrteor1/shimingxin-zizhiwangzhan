@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>照片墙｜石明鑫资料站</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="logo">石明鑫资料站</div>
+    <nav>
+      <a href="index.html" class="back-home">← 返回首页</a>
+      <a href="about.html">个人介绍</a>
+      <a href="programs.html">节目索引</a>
+      <a href="events.html">线下活动</a>
+      <a href="gallery.html">照片墙</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <h1>照片墙</h1>
+    <p class="lead">本站整理公开照片。图片版权归原作者及权利人所有，点击图片可放大查看。</p>
+
+    <section class="card photo-section">
+      <h2>见面会</h2>
+      <div class="photo-grid" id="meetGallery"></div>
+    </section>
+
+    <section class="card photo-section">
+      <h2>相关活动</h2>
+      <div class="photo-grid" id="eventsGallery"></div>
+    </section>
+
+    <section class="card photo-section">
+      <h2>节目</h2>
+      <div class="photo-grid" id="programsGallery"></div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="关闭">×</button>
+    <img src="" alt="放大图片" id="lightboxImg">
+  </div>
+
+  <footer>
+    <p>粉丝资料整理站 · 非官方网站</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

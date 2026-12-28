@@ -54,7 +54,7 @@ if (searchInput && resultCount && emptyState) {
 
 // ========== 照片墙：只需要改下面三个数组 ==========
 
-// 见面会照片：照片放在 images/meet/ 里
+// 见面会照片：照片放在 meet/ 里
 const meetPhotos = [
   "1.jpg",
   "2.jpg",
@@ -83,7 +83,7 @@ const meetPhotos = [
   "25.jpg"
 ];
 
-// 相关活动照片：照片放在 images/events/ 里
+// 相关活动照片：照片放在 events/ 里
 const eventPhotos = [
   "1.jpg",
   "2.jpg",
@@ -160,7 +160,7 @@ const eventPhotos = [
   "73.jpg"
 ];
 
-// 节目照片：照片放在 images/programs/ 里
+// 节目照片：照片放在 programs/ 里
 const programPhotos = [
   "1.jpg",
   "2.jpg",
